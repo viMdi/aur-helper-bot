@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+lxml
+requests
+beautifulsoup4
